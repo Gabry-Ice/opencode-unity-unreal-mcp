@@ -1,7 +1,7 @@
 {
   "name": "opencode-unity-unreal-mcp",
-  "version": "0.1.0",
-  "description": "OpenCode plugin that connects to the Unity and Unreal Engine MCP servers.",
+  "version": "0.2.0",
+  "description": "Modular OpenCode plugin for the Unity and Unreal Engine MCP servers, with per-module enable/disable.",
   "type": "module",
   "exports": {
     ".": "./src/index.ts"
