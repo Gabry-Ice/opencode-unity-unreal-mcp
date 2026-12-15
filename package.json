@@ -1,0 +1,35 @@
+{
+  "name": "opencode-unity-unreal-mcp",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that connects to the Unity and Unreal Engine MCP servers.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "mcp",
+    "unity",
+    "unreal",
+    "unreal-engine",
+    "game-engine"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabry-Ice/opencode-unity-unreal-mcp.git"
+  },
+  "homepage": "https://github.com/Gabry-Ice/opencode-unity-unreal-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Gabry-Ice/opencode-unity-unreal-mcp/issues"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
